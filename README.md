@@ -7,44 +7,48 @@
 </picture>
 
 <p align="center">
-  <strong>University student building backend systems and AI agent infrastructure.</strong><br>
-  Interested in the engineering around the model: sessions, tools, permissions, state, and memory.
+  <strong>University student turning agent ideas into inspectable, stateful systems.</strong><br>
+  Working on coding agents, role-playing runtimes, and source-grounded knowledge tools.
 </p>
 
-## Selected work
+## Building now
 
 ### [ly-pi](https://github.com/lyfmt/lypi)
 
-A local coding agent built in Java. It combines append-only sessions, context budgeting, multi-provider streaming, auditable tool execution, permission modes, subagents, long-term memory, and a native terminal UI.
+A local Java coding agent designed for long-running codebase work. Append-only sessions preserve branching history, while contract-driven modules keep models, tools, permissions, subagents, memory, and the terminal UI replaceable.
 
 `Java 21` `Spring Boot` `JLine` `JSONL` `Maven`
 
+[Architecture](https://github.com/lyfmt/lypi/blob/master/README.md#%E6%9E%B6%E6%9E%84%E6%A6%82%E8%A7%88) | [CI](https://github.com/lyfmt/lypi/actions/workflows/ci.yml)
+
 ### [rp4pi](https://github.com/lyfmt/rp4pi)
 
-A modular role-playing runtime built on [Pi](https://github.com/earendil-works/pi). Replaceable world packs connect GM adjudication, Writer output, deterministic SQLite state, snapshots, character agents, and optional long-term memory.
+A modular role-playing runtime built on [Pi](https://github.com/earendil-works/pi) that keeps storytelling and state transitions separate. World packs compose GM decisions, Writer output, deterministic SQLite state, character agents, snapshots, and optional long-term memory.
 
 `TypeScript` `Node.js` `SQLite` `OpenViking`
 
-## More experiments
+[Design notes](https://github.com/lyfmt/rp4pi/blob/main/docs/design/project-control-plane.md) | [CI](https://github.com/lyfmt/rp4pi/actions/workflows/ci.yml)
 
-| Project | What it explores | Stack |
-| --- | --- | --- |
-| [liiy-llm-wiki](https://github.com/lyfmt/liiy-llm-wiki) | A local-first knowledge agent that keeps model output grounded in traceable source material. | TypeScript, Node.js |
-| [gemini-for-claude-code](https://github.com/lyfmt/gemini-for-claude-code) | A Claude Code plugin for scheduled Gemini jobs and bounded tool-driven code generation. | JavaScript, Shell |
-| [liiy-filePlatform](https://github.com/lyfmt/liiy-filePlatform) | A small, database-free file relay with expiring uploads and a single-binary deployment. | Go |
+## Experiments
 
-## How I build
+- **[liiy-llm-wiki](https://github.com/lyfmt/liiy-llm-wiki)** - A local-first knowledge agent that keeps model output grounded in traceable source material. `TypeScript` `Node.js`
+- **[gemini-for-claude-code](https://github.com/lyfmt/gemini-for-claude-code)** - A Claude Code plugin for scheduled Gemini jobs and bounded tool-driven code generation. `JavaScript` `Shell`
+- **[liiy-filePlatform](https://github.com/lyfmt/liiy-filePlatform)** - A database-free file relay with expiring uploads and a single-binary deployment. `Go`
 
-- **Recoverable by default** - history should be append-only, inspectable, and safe to branch.
-- **Explicit at the boundaries** - tools, permissions, state transitions, and provider differences should stay visible.
-- **Small core, replaceable edges** - runtimes should depend on contracts instead of one model, interface, or storage layer.
-- **Grounded memory** - durable knowledge should lead back to sources, not just preserve generated summaries.
+## What I optimize for
+
+> My recurring design question: what must remain inspectable when the model, provider, process, or interface changes?
+
+- **Recoverability.** Append-only history should make work safe to branch and resume.
+- **Explicit boundaries.** Tools, permissions, and state transitions should stay visible and auditable.
+- **Replaceable edges.** Models, interfaces, and storage should sit behind stable contracts.
+- **Grounded memory.** Durable knowledge should lead back to sources, not preserve generated summaries alone.
 
 ## Toolbox
 
-| Languages | Runtime and storage | Engineering |
-| --- | --- | --- |
-| Java, TypeScript, Go, Python | Spring Boot, Node.js, SQLite, JSONL | Git, Maven, npm, GitHub Actions |
+- **Primary languages:** `Java` `TypeScript`
+- **Runtime and data:** `Spring Boot` `Node.js` `SQLite` `JSONL` `JLine`
+- **Also using:** `Go` `Python` `Shell` `Maven` `npm` `GitHub Actions`
 
 <p align="center">
   <a href="mailto:gailongya@gmail.com">Email</a>

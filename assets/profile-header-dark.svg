@@ -9,28 +9,28 @@
   <text x="72" y="124" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="72" font-weight="700">lyfmt</text>
   <text x="76" y="172" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="25">backend systems / agent runtimes</text>
   <line x1="76" y1="205" x2="620" y2="205" stroke="#30363d" stroke-width="2"/>
-  <text x="76" y="248" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20">Building dependable tools around models.</text>
+  <text x="76" y="248" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20">Engineering the runtime around the model.</text>
 
   <rect x="760" y="42" width="460" height="276" rx="8" fill="#161b22" stroke="#30363d" stroke-width="2"/>
   <rect x="760" y="42" width="460" height="48" rx="8" fill="#21262d"/>
   <rect x="760" y="82" width="460" height="8" fill="#21262d"/>
-  <text x="788" y="73" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="15">agent.runtime</text>
+  <text x="788" y="73" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="16">agent.runtime</text>
 
-  <text x="792" y="126" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="16">$ inspect --layer=runtime</text>
+  <text x="792" y="126" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="17">$ inspect --layer=runtime</text>
 
   <rect x="792" y="150" width="6" height="22" fill="#58a6ff"/>
-  <text x="816" y="167" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="17" font-weight="700">SESSION</text>
-  <text x="938" y="167" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="17">recoverable</text>
+  <text x="816" y="167" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19" font-weight="700">SESSION</text>
+  <text x="938" y="167" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19">recoverable</text>
 
   <rect x="792" y="187" width="6" height="22" fill="#3fb950"/>
-  <text x="816" y="204" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="17" font-weight="700">TOOLS</text>
-  <text x="938" y="204" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="17">auditable</text>
+  <text x="816" y="204" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19" font-weight="700">TOOLS</text>
+  <text x="938" y="204" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19">auditable</text>
 
   <rect x="792" y="224" width="6" height="22" fill="#d29922"/>
-  <text x="816" y="241" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="17" font-weight="700">STATE</text>
-  <text x="938" y="241" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="17">explicit</text>
+  <text x="816" y="241" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19" font-weight="700">STATE</text>
+  <text x="938" y="241" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19">explicit</text>
 
   <rect x="792" y="261" width="6" height="22" fill="#f85149"/>
-  <text x="816" y="278" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="17" font-weight="700">MEMORY</text>
-  <text x="938" y="278" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="17">durable</text>
+  <text x="816" y="278" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19" font-weight="700">MEMORY</text>
+  <text x="938" y="278" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="19">durable</text>
 </svg>
