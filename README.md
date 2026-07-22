@@ -35,7 +35,7 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lyfmt&theme=github_dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lyfmt&theme=github_dark&v=20260722" />
     <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lyfmt&theme=github" alt="lyfmt's GitHub activity overview" />
   </picture>
 </div>
