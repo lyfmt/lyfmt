@@ -1,41 +1,53 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-header-mobile-dark.svg">
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile-header-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light.svg">
+  <img width="100%" src="./assets/profile-header-light.svg" alt="lyfmt - backend systems and agent runtimes">
+</picture>
 
-# Hi, I'm lyfmt
-
-**大学在读 · Backend Development / AI Agent**
-
-<p>
-  <img src="https://img.shields.io/badge/Student-大学在读-0969da?style=flat-square" alt="大学在读" />
-  <img src="https://img.shields.io/badge/Learning-Backend-238636?style=flat-square" alt="学习后端开发" />
-  <img src="https://img.shields.io/badge/Exploring-AI_Agent-d97706?style=flat-square" alt="探索 AI Agent" />
+<p align="center">
+  <strong>University student building backend systems and AI agent infrastructure.</strong><br>
+  Interested in the engineering around the model: sessions, tools, permissions, state, and memory.
 </p>
 
-在代码、系统与智能体之间持续学习，把想法做成真正可运行的东西。
+## Selected work
 
-</div>
+### [ly-pi](https://github.com/lyfmt/lypi)
 
-## 学习方向
+A local coding agent built in Java. It combines append-only sessions, context budgeting, multi-provider streaming, auditable tool execution, permission modes, subagents, long-term memory, and a native terminal UI.
 
-| 方向 | 当前关注 |
-| --- | --- |
-| **Backend Development** | API 设计、数据处理、服务端工程实践 |
-| **AI Agent** | 工具调用、上下文管理、工作流与 Agent 应用 |
+`Java 21` `Spring Boot` `JLine` `JSONL` `Maven`
 
-## 项目语言
+### [rp4pi](https://github.com/lyfmt/rp4pi)
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
+A modular role-playing runtime built on [Pi](https://github.com/earendil-works/pi). Replaceable world packs connect GM adjudication, Writer output, deterministic SQLite state, snapshots, character agents, and optional long-term memory.
+
+`TypeScript` `Node.js` `SQLite` `OpenViking`
+
+## More experiments
+
+| Project | What it explores | Stack |
+| --- | --- | --- |
+| [liiy-llm-wiki](https://github.com/lyfmt/liiy-llm-wiki) | A local-first knowledge agent that keeps model output grounded in traceable source material. | TypeScript, Node.js |
+| [gemini-for-claude-code](https://github.com/lyfmt/gemini-for-claude-code) | A Claude Code plugin for scheduled Gemini jobs and bounded tool-driven code generation. | JavaScript, Shell |
+| [liiy-filePlatform](https://github.com/lyfmt/liiy-filePlatform) | A small, database-free file relay with expiring uploads and a single-binary deployment. | Go |
+
+## How I build
+
+- **Recoverable by default** - history should be append-only, inspectable, and safe to branch.
+- **Explicit at the boundaries** - tools, permissions, state transitions, and provider differences should stay visible.
+- **Small core, replaceable edges** - runtimes should depend on contracts instead of one model, interface, or storage layer.
+- **Grounded memory** - durable knowledge should lead back to sources, not just preserve generated summaries.
+
+## Toolbox
+
+| Languages | Runtime and storage | Engineering |
+| --- | --- | --- |
+| Java, TypeScript, Go, Python | Spring Boot, Node.js, SQLite, JSONL | Git, Maven, npm, GitHub Actions |
+
+<p align="center">
+  <a href="mailto:gailongya@gmail.com">Email</a>
+  &nbsp;/&nbsp;
+  <a href="https://github.com/lyfmt?tab=repositories">Repositories</a>
 </p>
-
-## GitHub 概览
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lyfmt&theme=github_dark&v=20260722" />
-    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lyfmt&theme=github" alt="lyfmt's GitHub activity overview" />
-  </picture>
-</div>

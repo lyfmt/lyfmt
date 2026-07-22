@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="title description">
+  <title id="title">lyfmt - backend systems and agent runtimes</title>
+  <desc id="description">A compact profile banner for mobile screens.</desc>
+
+  <rect width="720" height="320" fill="#0d1117"/>
+  <path d="M0 64H720M0 128H720M0 192H720M0 256H720M144 0V320M288 0V320M432 0V320M576 0V320" stroke="#30363d" stroke-width="1" opacity="0.6"/>
+  <rect x="0" y="0" width="10" height="320" fill="#58a6ff"/>
+
+  <text x="54" y="126" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="92" font-weight="700">lyfmt</text>
+  <text x="58" y="190" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="31">backend systems /</text>
+  <text x="58" y="238" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace" font-size="31">agent runtimes</text>
+
+  <rect x="638" y="66" width="8" height="34" fill="#58a6ff"/>
+  <rect x="638" y="118" width="8" height="34" fill="#3fb950"/>
+  <rect x="638" y="170" width="8" height="34" fill="#d29922"/>
+  <rect x="638" y="222" width="8" height="34" fill="#f85149"/>
+</svg>
