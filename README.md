@@ -14,14 +14,14 @@
 
 </div>
 
-## Learning Focus
+## 学习方向
 
 | 方向 | 当前关注 |
 | --- | --- |
 | **Backend Development** | API 设计、数据处理、服务端工程实践 |
 | **AI Agent** | 工具调用、上下文管理、工作流与 Agent 应用 |
 
-## Project Languages
+## 项目语言
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -31,7 +31,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
 </p>
 
-## GitHub Overview
+## GitHub 概览
 
 <div align="center">
   <picture>
